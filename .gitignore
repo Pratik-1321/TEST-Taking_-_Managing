@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+.vercel/
+__pycache__/
+*.pyc
+.env
+data/portal.db
+data/*.db-journal
+data/*.db-wal
+
+.vercel
+.env*

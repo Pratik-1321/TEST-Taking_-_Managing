@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Admin Portal · Mentor Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <!-- MENTOR AUTHENTICATION GATE -->
+  <section id="authGate" style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
+    <div class="cr-panel" style="max-width:440px;width:100%;padding:0;overflow:hidden;border-radius:14px;box-shadow:0 12px 34px rgba(16,33,71,0.12);">
+      <div style="background:var(--navy-deep);color:#fff;padding:22px 24px;border-bottom:3px solid var(--gold);">
+        <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold-bright);font-weight:700;">IMS AHMEDABAD · RESTRICTED ACCESS</div>
+        <h1 id="authHeading" style="font-family:var(--font-serif);font-size:24px;margin:4px 0 2px;">Mentor Admin Portal</h1>
+        <div id="authSubtext" style="font-size:13px;color:#cfd9ec;">Checking portal security...</div>
+      </div>
+      <div style="padding:22px 24px;">
+        <div id="authError" class="alert alert-error hidden"></div>
+        <form id="authForm" class="hidden">
+          <div class="form-field">
+            <label class="form-label" for="authUsername">Username</label>
+            <input class="form-input" id="authUsername" type="text" required placeholder="Enter username" autocomplete="username" />
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="authPassword">Password</label>
+            <input class="form-input" id="authPassword" type="password" required placeholder="Enter password" autocomplete="current-password" />
+          </div>
+          <button type="submit" class="btn btn-navy" id="btnAuthSubmit" style="width:100%;padding:12px;">Sign In</button>
+        </form>
+        <p style="margin:16px 0 0;font-size:12px;color:var(--muted);text-align:center;">
+          Students: please open the direct test link shared by your mentor.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div id="adminApp" class="hidden">
+  <header class="admin-topbar">
+    <div class="admin-brand">
+      <span class="admin-brand-eyebrow" id="mentorHeaderSub">IMS AHMEDABAD · MENTOR TEST PORTAL</span>
+      <span class="admin-brand-title">CMAT Test Admin &amp; Class Results</span>
+    </div>
+    <nav class="admin-nav">
+      <button class="nav-tab active" data-view="tests">Tests &amp; Links</button>
+      <button class="nav-tab" data-view="results">Class Result</button>
+      <button class="btn btn-gold btn-sm" id="btnOpenCreate">+ Generate Test</button>
+      <button class="nav-tab hidden" id="btnManageMentors" title="Add or manage teacher logins">Teachers</button>
+      <button class="nav-tab" id="btnChangePassword" title="Change my password">Password</button>
+      <button class="nav-tab" id="btnLogout" title="Lock admin portal">Logout</button>
+    </nav>
+  </header>
+
+  <main class="admin-container">
+    <!-- VIEW 1: TESTS & SHAREABLE LINKS -->
+    <section id="view-tests">
+      <div class="section-header">
+        <div>
+          <h1>Generated Tests &amp; Student Links</h1>
+          <p class="section-sub">
+            Upload any question file, generate tests, share the link with students, and track live submissions.
+          </p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <span class="pill pill-active" id="liveBadge">● Live Auto-Refresh</span>
+          <button class="btn btn-outline btn-sm" id="btnRefreshTests">Refresh</button>
+        </div>
+      </div>
+
+      <div id="lanNotice" class="alert alert-info hidden"></div>
+      <div id="testsGrid" class="tests-grid"></div>
+    </section>
+
+    <!-- VIEW 2: CLASS RESULT -->
+    <section id="view-results" class="hidden">
+      <div class="cr-toolbar no-print">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <label for="resultTestSelect" style="font-weight:700;color:var(--navy);font-size:14px;">Test:</label>
+          <select id="resultTestSelect" class="form-input" style="width:auto;padding:8px 12px;font-size:14px;"></select>
+          <button class="btn btn-outline btn-sm" id="btnRefreshResults">Refresh Results</button>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-outline btn-sm" id="btnCopyShareFromResult">Copy Student Link</button>
+          <button class="btn btn-outline btn-sm" id="btnExportCsv">Export CSV</button>
+          <button class="btn btn-navy btn-sm" id="btnPrintResult">Print / Save PDF</button>
+          <button class="btn btn-danger btn-sm" id="btnDeleteResult">Delete Result</button>
+        </div>
+      </div>
+
+      <div id="classResultContainer"></div>
+    </section>
+  </main>
+
+  <!-- MODAL: GENERATE TEST -->
+  <div id="createTestModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>Generate New Test</h2>
+        <button class="btn btn-outline btn-sm" id="btnCloseCreate">Close</button>
+      </div>
+      <div id="createTestError" class="alert alert-error hidden"></div>
+      <form id="createTestForm">
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label class="form-label">Test Title / Code</label>
+            <input class="form-input" name="title" required placeholder="e.g. CMAT-VOCAB-03" />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Subtitle / Topic Label</label>
+            <input class="form-input" name="subtitle" placeholder="e.g. Vocabulary Practice" />
+          </div>
+        </div>
+        <div class="form-field" style="background:var(--bg-ivory);border:1px solid var(--border);border-radius:10px;padding:12px 14px;">
+          <label class="form-label" style="margin-bottom:6px;">Question Data Source (Questions Only · Any File Format)</label>
+          <p style="margin:0 0 8px;font-size:12px;color:var(--muted);">
+            Upload any question paper file (PDF, Word, Excel, CSV, TXT, JSON, HTML, Image). Only questions are read from this file.
+          </p>
+          <input type="file" id="questionFileInput" required class="form-input" style="padding:8px 10px;font-size:13px;" />
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;">
+            <span id="fileSourceStatus" style="font-size:12px;font-weight:600;color:var(--muted);">No file selected</span>
+            <span style="font-size:12px;color:var(--muted);">
+              Sample format: <a href="/api/data-files/sample_questions.csv" download>sample.csv</a>
+            </span>
+          </div>
+        </div>
+
+        <div class="form-field" style="background:#f4f7fc;border:1px solid var(--border-cool);border-radius:10px;padding:12px 14px;">
+          <label class="form-label" for="answerKeyInput" style="margin-bottom:4px;">Answer Key (Required)</label>
+          <p style="margin:0 0 8px;font-size:12px;color:var(--muted);">
+            Enter/paste answers (e.g. <code>1-C, 2-A, 3-D</code> or <code>C A D...</code>) or upload an Answer Key file. All correct answers come from here.
+          </p>
+          <textarea id="answerKeyInput" name="answerKeyText" required rows="3" class="form-input" style="font-family:Consolas,monospace;font-size:13px;padding:9px 11px;" placeholder="e.g. 1-C, 2-C, 3-A, 4-A, 5-D ...  or  C C A A D ..."></textarea>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;">
+            <span id="answerKeyStatus" style="font-size:12px;font-weight:600;color:var(--muted);">No answer key entered yet</span>
+            <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+              Load Key from File
+              <input type="file" id="answerKeyFileInput" style="display:none;" />
+            </label>
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label class="form-label">Number of Questions</label>
+            <input class="form-input" type="number" id="createQuestionCount" name="questionCount" min="1" placeholder="Auto from file" required />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Question Selection</label>
+            <select class="form-input" name="selectionMode">
+              <option value="sequential">Sequential (1 to N)</option>
+              <option value="random">Random Subset</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label class="form-label">Duration (minutes)</label>
+          <input class="form-input" type="number" name="durationMinutes" min="1" max="180" value="40" required />
+        </div>
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label class="form-label">Correct Marks (+)</label>
+            <input class="form-input" type="number" step="0.5" name="positiveMarks" value="4" required />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Wrong Penalty (−)</label>
+            <input class="form-input" type="number" step="0.5" name="negativeMarks" value="1" required />
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label class="form-label">Default Batch</label>
+            <input class="form-input" name="batch" value="27CNS02" />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Access Code (optional)</label>
+            <input class="form-input" name="accessCode" placeholder="Leave blank for open link" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label class="form-label">Institute Header</label>
+          <input class="form-input" name="instituteHeader" value="IMS AHMEDABAD · TRUSTED FOR SUCCESS" />
+        </div>
+        <div class="form-field" style="display:flex;align-items:center;gap:8px;">
+          <input type="checkbox" id="proctoringToggle" name="proctoringEnabled" checked style="width:16px;height:16px;" />
+          <label for="proctoringToggle" style="font-size:14px;font-weight:600;color:var(--navy);">
+            Enforce Fullscreen &amp; 3-Strike Tab-Switch Auto-Submit
+          </label>
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:14px;">
+          <button type="button" class="btn btn-outline" id="btnCancelCreate">Cancel</button>
+          <button type="submit" class="btn btn-navy">Generate Test &amp; Link</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: STUDENT DETAIL REPORT -->
+  <div id="studentReportModal" class="modal-backdrop hidden">
+    <div class="modal-card wide">
+      <div class="modal-head">
+        <h2 id="srModalTitle">Student Report Card</h2>
+        <button class="btn btn-outline btn-sm" id="btnCloseStudentModal">Close</button>
+      </div>
+      <div id="srModalBody"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: MANAGE TEACHERS / MENTORS -->
+  <div id="mentorsModal" class="modal-backdrop hidden">
+    <div class="modal-card wide">
+      <div class="modal-head">
+        <h2>Manage Teacher / Mentor Logins</h2>
+        <button class="btn btn-outline btn-sm" id="btnCloseMentors">Close</button>
+      </div>
+      <div id="mentorsError" class="alert alert-error hidden"></div>
+      <div id="mentorsOk" class="alert alert-info hidden"></div>
+      <form id="addMentorForm" style="background:var(--bg-ivory);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:16px;">
+        <div style="font-weight:700;color:var(--navy);font-size:14px;margin-bottom:10px;">Add New Teacher / Mentor Account</div>
+        <div class="form-grid-2">
+          <div class="form-field" style="margin-bottom:10px;">
+            <label class="form-label">Username</label>
+            <input class="form-input" name="username" required placeholder="e.g. Priya_Shah" pattern="[A-Za-z0-9_.-]{3,32}" />
+          </div>
+          <div class="form-field" style="margin-bottom:10px;">
+            <label class="form-label">Full Name</label>
+            <input class="form-input" name="displayName" required placeholder="e.g. Priya Shah" />
+          </div>
+          <div class="form-field" style="margin-bottom:10px;">
+            <label class="form-label">Password (min 6 chars)</label>
+            <input class="form-input" type="password" name="password" required minlength="6" placeholder="Create password" />
+          </div>
+          <div class="form-field" style="margin-bottom:10px;">
+            <label class="form-label">Role</label>
+            <select class="form-input" name="role">
+              <option value="teacher">Teacher (own tests &amp; results)</option>
+              <option value="admin">Admin Mentor (all tests + manage teachers)</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-navy btn-sm">+ Create Mentor Login</button>
+      </form>
+      <div class="students-table-wrap">
+        <table class="students-table">
+          <thead>
+            <tr>
+              <th>Username</th>
+              <th>Name</th>
+              <th class="num">Role</th>
+              <th class="num">Tests</th>
+              <th class="num">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="mentorsTbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CHANGE PASSWORD -->
+  <div id="changePwModal" class="modal-backdrop hidden">
+    <div class="modal-card" style="max-width:420px;">
+      <div class="modal-head">
+        <h2>Change Password</h2>
+        <button class="btn btn-outline btn-sm" id="btnCloseChangePw">Close</button>
+      </div>
+      <div id="changePwError" class="alert alert-error hidden"></div>
+      <div id="changePwOk" class="alert alert-info hidden"></div>
+      <form id="changePwForm">
+        <div class="form-field">
+          <label class="form-label">Current Password</label>
+          <input class="form-input" type="password" name="currentPassword" required />
+        </div>
+        <div class="form-field">
+          <label class="form-label">New Password (min 6 characters)</label>
+          <input class="form-input" type="password" name="newPassword" required minlength="6" />
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:10px;">
+          <button type="submit" class="btn btn-navy">Update Password</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  </div> <!-- end #adminApp -->
+
+  <script>
+    (function () {
+      const gate = document.getElementById('authGate');
+      const app = document.getElementById('adminApp');
+      const form = document.getElementById('authForm');
+      const errBox = document.getElementById('authError');
+      const userInp = document.getElementById('authUsername');
+      const pwInp = document.getElementById('authPassword');
+      const heading = document.getElementById('authHeading');
+      const subtext = document.getElementById('authSubtext');
+      const submitBtn = document.getElementById('btnAuthSubmit');
+
+      function unlockPortal(mentor) {
+        window.__MENTOR_USER = mentor || null;
+        gate.classList.add('hidden');
+        app.classList.remove('hidden');
+        if (!document.getElementById('adminJsScript')) {
+          const s = document.createElement('script');
+          s.id = 'adminJsScript';
+          s.src = '/js/admin.js';
+          document.body.appendChild(s);
+        }
+      }
+
+      async function checkStatus() {
+        try {
+          const res = await fetch('/api/mentor/status', { cache: 'no-store' });
+          const data = await res.json();
+          if (data.authenticated) {
+            unlockPortal(data.mentor);
+            return;
+          }
+          form.classList.remove('hidden');
+          heading.textContent = 'Mentor Admin Login';
+          subtext.textContent = 'Sign in with your mentor username and password.';
+        } catch {
+          subtext.textContent = 'Unable to connect to portal server.';
+        }
+      }
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        errBox.classList.add('hidden');
+        submitBtn.disabled = true;
+        try {
+          const res = await fetch('/api/mentor/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              username: userInp.value.trim(),
+              password: pwInp.value,
+            }),
+          });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok) throw new Error(data.error || 'Authentication failed.');
+          pwInp.value = '';
+          unlockPortal(data.mentor);
+        } catch (err) {
+          errBox.textContent = err.message;
+          errBox.classList.remove('hidden');
+        } finally {
+          submitBtn.disabled = false;
+        }
+      });
+
+      checkStatus();
+    })();
+  </script>
+</body>
+</html>

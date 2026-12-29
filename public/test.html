@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMAT Online Test</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="student-shell">
+  <!-- SCREEN 1: REGISTRATION & INSTRUCTIONS -->
+  <section id="screen-landing" class="student-landing-wrap">
+    <div id="landingLoading" class="alert alert-info">Loading test details...</div>
+    <div id="landingError" class="alert alert-error hidden"></div>
+
+    <div id="landingContent" class="hidden">
+      <div style="margin-bottom:14px;">
+        <div id="testEyebrow" style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);font-weight:700;"></div>
+        <h1 id="testTitle" style="font-family:var(--font-serif);font-size:26px;color:var(--navy);margin:2px 0 4px;"></h1>
+        <div id="testSubtitle" style="font-size:14px;color:var(--muted);"></div>
+      </div>
+
+      <div class="landing-pills" id="landingPills"></div>
+
+      <h2 class="instructions-heading">Instructions</h2>
+      <ul class="instructions-list" id="instructionsList"></ul>
+
+      <form id="startForm">
+        <div class="form-field">
+          <label class="form-label" for="inpName">Full name</label>
+          <input class="form-input" id="inpName" name="studentName" required placeholder="e.g. Aastha Sharma" />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="inpEmail">Your email (your report card comes here)</label>
+          <input class="form-input" id="inpEmail" type="email" name="email" required placeholder="you@example.com" />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="inpEmail2">Re-enter your email</label>
+          <input class="form-input" id="inpEmail2" type="email" name="emailConfirm" required placeholder="you@example.com" />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="inpWhatsapp">WhatsApp number</label>
+          <input class="form-input" id="inpWhatsapp" type="tel" name="whatsapp" required inputmode="numeric" maxlength="10" pattern="[0-9]{10}" placeholder="Enter 10-digit WhatsApp number" />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="inpParentEmail">Parent’s email (optional)</label>
+          <input class="form-input" id="inpParentEmail" type="email" name="parentEmail" placeholder="parent@example.com" />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="inpBatch">Batch</label>
+          <input class="form-input" id="inpBatch" name="batch" required placeholder="e.g. 27CNS02" />
+        </div>
+
+        <div class="form-field hidden" id="accessCodeField">
+          <label class="form-label" for="inpAccessCode">Access code (your mentor will announce it)</label>
+          <input class="form-input" id="inpAccessCode" name="accessCode" placeholder="Enter access code" autocomplete="off" />
+        </div>
+
+        <div id="startFormError" class="alert alert-error hidden"></div>
+
+        <button type="submit" class="btn btn-navy" id="btnStartTest" style="width:100%;padding:14px;font-size:16px;">
+          Start test
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: ACTIVE EXAM INTERFACE -->
+  <section id="screen-exam" class="exam-screen hidden">
+    <div class="watermark-layer" aria-hidden="true">
+      <div class="watermark-grid" id="watermarkGrid"></div>
+    </div>
+
+    <div class="exam-topbar">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="section-pill">Section 1</span>
+        <span id="examTitleBadge" style="font-weight:700;color:var(--navy);font-size:14px;"></span>
+      </div>
+      <div class="exam-timer-bar">
+        <span id="syncIndicator" style="font-size:12px;color:var(--muted);font-weight:600;">Saved</span>
+        <span id="warningPill" class="pill pill-closed hidden">Warnings: 0/2</span>
+        <span id="timerChip" class="timer-chip">40:00</span>
+      </div>
+    </div>
+
+    <div class="exam-layout">
+      <!-- Question Panel -->
+      <div class="question-card">
+        <div class="q-header">
+          <div class="q-title-group">
+            <span class="q-num-title" id="qNumTitle">Question 1</span>
+            <span class="mcq-badge">MCQ</span>
+          </div>
+          <span class="q-marking" id="qMarking">+4 / −1</span>
+        </div>
+
+        <div class="q-stem" id="qStem"></div>
+        <div class="options-stack" id="optionsStack"></div>
+
+        <div class="q-actions-bar">
+          <div class="q-actions-left">
+            <button type="button" class="btn btn-outline" id="btnPrev">◀ Previous</button>
+            <button type="button" class="btn btn-outline" id="btnClear">Clear</button>
+          </div>
+          <div class="q-actions-right">
+            <button type="button" class="btn btn-outline" id="btnReviewNext">Mark for review &amp; next</button>
+            <button type="button" class="btn btn-navy" id="btnSaveNext">Save &amp; next ▶</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Palette Sidebar -->
+      <aside class="palette-card">
+        <h3 class="palette-title">Section 1</h3>
+        <div class="palette-grid" id="paletteGrid"></div>
+
+        <div class="palette-legend">
+          <div class="legend-item"><span class="legend-dot answered"></span> Answered</div>
+          <div class="legend-item"><span class="legend-dot not-answered"></span> Not answered</div>
+          <div class="legend-item"><span class="legend-dot review"></span> For review</div>
+          <div class="legend-item"><span class="legend-dot not-visited"></span> Not visited</div>
+        </div>
+
+        <div class="answered-counter" id="answeredCounter">Answered 0 / 50</div>
+        <button type="button" class="btn btn-gold" id="btnSubmitTest" style="width:100%;padding:12px;font-size:15px;">
+          Submit test
+        </button>
+
+        <p class="sync-note">
+          Answers are saved on this device instantly and to the server every minute. If the internet drops, keep going — nothing is lost.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: STUDENT REPORT CARD -->
+  <section id="screen-report" class="admin-container hidden">
+    <div class="cr-sheet" id="studentReportSheet"></div>
+  </section>
+
+  <!-- MODAL: PROCTORING WARNING -->
+  <div id="warningModal" class="modal-backdrop hidden">
+    <div class="modal-card" style="max-width:460px;">
+      <div class="modal-head">
+        <h2 style="color:var(--red);">Screen / Tab Switch Detected</h2>
+      </div>
+      <p id="warningModalMsg" style="font-size:15px;margin:0 0 18px;color:var(--text);"></p>
+      <button type="button" class="btn btn-navy" id="btnAckWarning" style="width:100%;">
+        Return to Fullscreen &amp; Continue Test
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL: CONFIRM SUBMIT -->
+  <div id="submitModal" class="modal-backdrop hidden">
+    <div class="modal-card" style="max-width:460px;">
+      <div class="modal-head">
+        <h2>Submit Test?</h2>
+      </div>
+      <div id="submitSummaryText" style="font-size:14px;color:var(--text);margin-bottom:18px;"></div>
+      <div id="submitError" class="alert alert-error hidden"></div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;">
+        <button type="button" class="btn btn-outline" id="btnCancelSubmit">Back to Test</button>
+        <button type="button" class="btn btn-gold" id="btnConfirmSubmit">Confirm &amp; Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/test.js"></script>
+</body>
+</html>

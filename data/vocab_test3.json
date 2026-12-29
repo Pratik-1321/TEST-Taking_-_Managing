@@ -1,0 +1,1337 @@
+[
+  {
+    "id": 1,
+    "source": "Vocab_Test3",
+    "word": "ABSTEMIOUS",
+    "prompt": "Choose the option that best defines the word: ABSTEMIOUS",
+    "options": {
+      "A": "Expressing much in few words",
+      "B": "Intended to teach, sometimes in an overly instructive way",
+      "C": "Moderate in eating and drinking",
+      "D": "A departure from what is normal or expected"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 2,
+    "source": "Vocab_Test3",
+    "word": "ACRIMONY",
+    "prompt": "Choose the option that best defines the word: ACRIMONY",
+    "options": {
+      "A": "Mysterious and difficult to understand",
+      "B": "Fair and not favouring either side",
+      "C": "Bitterness or ill feeling in speech or behaviour",
+      "D": "A lack of harmony or agreement"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 3,
+    "source": "Vocab_Test3",
+    "word": "ACQUIESCE",
+    "prompt": "Choose the option that best defines the word: ACQUIESCE",
+    "options": {
+      "A": "To accept something reluctantly without protest",
+      "B": "Looking or sounding overly sad",
+      "C": "Showing careful and persistent effort",
+      "D": "Moderate in eating and drinking"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 4,
+    "source": "Vocab_Test3",
+    "word": "ADULATION",
+    "prompt": "Choose the option that best defines the word: ADULATION",
+    "options": {
+      "A": "Excessive praise or admiration",
+      "B": "Fluent and persuasive in speaking or writing",
+      "C": "Strong and healthy; able to withstand difficulty",
+      "D": "Playfully unusual or unpredictable"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 5,
+    "source": "Vocab_Test3",
+    "word": "ANACHRONISM",
+    "prompt": "Choose the option that best defines the word: ANACHRONISM",
+    "options": {
+      "A": "Occurring occasionally and irregularly",
+      "B": "Without faults or mistakes",
+      "C": "Capable of working successfully",
+      "D": "Something placed in a period where it does not belong"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 6,
+    "source": "Vocab_Test3",
+    "word": "ANTIPATHY",
+    "prompt": "Choose the option that best defines the word: ANTIPATHY",
+    "options": {
+      "A": "Willing to cooperate or be influenced",
+      "B": "Showing intense passion or enthusiasm",
+      "C": "A strong feeling of dislike",
+      "D": "To erase or remove completely"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 7,
+    "source": "Vocab_Test3",
+    "word": "APATHY",
+    "prompt": "Choose the option that best defines the word: APATHY",
+    "options": {
+      "A": "Firm and not changing in purpose or belief",
+      "B": "A state of calmness and peace",
+      "C": "Lack of interest, enthusiasm, or concern",
+      "D": "Kind and well-meaning"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 8,
+    "source": "Vocab_Test3",
+    "word": "AVARICE",
+    "prompt": "Choose the option that best defines the word: AVARICE",
+    "options": {
+      "A": "An extreme desire for wealth",
+      "B": "A person fanatically devoted to a cause",
+      "C": "Having extensive knowledge gained through study",
+      "D": "Producing no useful result; pointless"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 9,
+    "source": "Vocab_Test3",
+    "word": "BELLIGERENT",
+    "prompt": "Choose the option that best defines the word: BELLIGERENT",
+    "options": {
+      "A": "To make a problem or situation worse",
+      "B": "A person fanatically devoted to a cause",
+      "C": "Hostile and eager to fight",
+      "D": "Existing naturally from birth"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 10,
+    "source": "Vocab_Test3",
+    "word": "BENEVOLENT",
+    "prompt": "Choose the option that best defines the word: BENEVOLENT",
+    "options": {
+      "A": "Kind and well-meaning",
+      "B": "Unlikely to change or improve, often for the worse",
+      "C": "Showing intense passion or enthusiasm",
+      "D": "A leader who wins support by appealing to emotions and prejudice"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 11,
+    "source": "Vocab_Test3",
+    "word": "BOMBASTIC",
+    "prompt": "Choose the option that best defines the word: BOMBASTIC",
+    "options": {
+      "A": "Clear and easy to understand",
+      "B": "Firmly loyal or determined",
+      "C": "Using grand, exaggerated language",
+      "D": "Long-lasting bitterness or resentment"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 12,
+    "source": "Vocab_Test3",
+    "word": "BREVITY",
+    "prompt": "Choose the option that best defines the word: BREVITY",
+    "options": {
+      "A": "The quality of being brief",
+      "B": "A strong feeling of dislike",
+      "C": "Showing careful and persistent effort",
+      "D": "Fundamentally different in kind or character"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 13,
+    "source": "Vocab_Test3",
+    "word": "CANDID",
+    "prompt": "Choose the option that best defines the word: CANDID",
+    "options": {
+      "A": "To give a false impression of something",
+      "B": "To examine very carefully",
+      "C": "Logical and consistent; easy to understand",
+      "D": "Honest and direct"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 14,
+    "source": "Vocab_Test3",
+    "word": "CAPRICIOUS",
+    "prompt": "Choose the option that best defines the word: CAPRICIOUS",
+    "options": {
+      "A": "Mysterious and difficult to understand",
+      "B": "To accept something reluctantly without protest",
+      "C": "Changing suddenly and unpredictably",
+      "D": "A state of calmness and peace"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 15,
+    "source": "Vocab_Test3",
+    "word": "CATHARSIS",
+    "prompt": "Choose the option that best defines the word: CATHARSIS",
+    "options": {
+      "A": "Release of strong or suppressed emotions",
+      "B": "Suggested without being directly stated",
+      "C": "Language used to persuade or impress",
+      "D": "Hostile and eager to fight"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 16,
+    "source": "Vocab_Test3",
+    "word": "CENSURE",
+    "prompt": "Choose the option that best defines the word: CENSURE",
+    "options": {
+      "A": "Strict, precise, and demanding",
+      "B": "Without faults or mistakes",
+      "C": "To express strong disapproval",
+      "D": "Able to recover quickly from difficulty"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 17,
+    "source": "Vocab_Test3",
+    "word": "CLANDESTINE",
+    "prompt": "Choose the option that best defines the word: CLANDESTINE",
+    "options": {
+      "A": "Uncertain or likely to become dangerous",
+      "B": "Kept secret, especially for an improper purpose",
+      "C": "The quality of being brief",
+      "D": "Language used to persuade or impress"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 18,
+    "source": "Vocab_Test3",
+    "word": "COHERENT",
+    "prompt": "Choose the option that best defines the word: COHERENT",
+    "options": {
+      "A": "Existing naturally from birth",
+      "B": "Strong and healthy; able to withstand difficulty",
+      "C": "A strong feeling of dislike",
+      "D": "Logical and consistent; easy to understand"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 19,
+    "source": "Vocab_Test3",
+    "word": "COLLUSION",
+    "prompt": "Choose the option that best defines the word: COLLUSION",
+    "options": {
+      "A": "Secret cooperation for a dishonest purpose",
+      "B": "To steal money entrusted to one's care",
+      "C": "Existing naturally from birth",
+      "D": "Clear and easy to understand"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 20,
+    "source": "Vocab_Test3",
+    "word": "CONUNDRUM",
+    "prompt": "Choose the option that best defines the word: CONUNDRUM",
+    "options": {
+      "A": "A difficult problem with no easy solution",
+      "B": "Extremely happy and excited",
+      "C": "A departure from what is normal or expected",
+      "D": "The ability to produce the intended result"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 21,
+    "source": "Vocab_Test3",
+    "word": "COPIOUS",
+    "prompt": "Choose the option that best defines the word: COPIOUS",
+    "options": {
+      "A": "Persistent and unwilling to give up",
+      "B": "Respectful submission to another's judgement or wishes",
+      "C": "Available in large amounts",
+      "D": "Fundamentally different in kind or character"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 22,
+    "source": "Vocab_Test3",
+    "word": "DECORUM",
+    "prompt": "Choose the option that best defines the word: DECORUM",
+    "options": {
+      "A": "Proper and respectful behaviour",
+      "B": "Capable of working successfully",
+      "C": "Bitterness or ill feeling in speech or behaviour",
+      "D": "Very attentive to detail; hard to please"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 23,
+    "source": "Vocab_Test3",
+    "word": "DEMAGOGUE",
+    "prompt": "Choose the option that best defines the word: DEMAGOGUE",
+    "options": {
+      "A": "A leader who wins support by appealing to emotions and prejudice",
+      "B": "Wise and careful, especially about decisions",
+      "C": "To weaken or drain energy",
+      "D": "Open to more than one interpretation; unclear"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 24,
+    "source": "Vocab_Test3",
+    "word": "DENIGRATE",
+    "prompt": "Choose the option that best defines the word: DENIGRATE",
+    "options": {
+      "A": "Available in large amounts",
+      "B": "Respectful submission to another's judgement or wishes",
+      "C": "To erase or remove completely",
+      "D": "To unfairly criticise or belittle"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 25,
+    "source": "Vocab_Test3",
+    "word": "DIDACTIC",
+    "prompt": "Choose the option that best defines the word: DIDACTIC",
+    "options": {
+      "A": "Firmly loyal or determined",
+      "B": "Intended to teach, sometimes in an overly instructive way",
+      "C": "Producing no useful result; pointless",
+      "D": "A person who begs for a living"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 26,
+    "source": "Vocab_Test3",
+    "word": "DILIGENT",
+    "prompt": "Choose the option that best defines the word: DILIGENT",
+    "options": {
+      "A": "Long-lasting bitterness or resentment",
+      "B": "Showing careful and persistent effort",
+      "C": "Showing good judgement",
+      "D": "Looking or sounding overly sad"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 27,
+    "source": "Vocab_Test3",
+    "word": "DISSONANCE",
+    "prompt": "Choose the option that best defines the word: DISSONANCE",
+    "options": {
+      "A": "Secret cooperation for a dishonest purpose",
+      "B": "Fair and not favouring either side",
+      "C": "A lack of harmony or agreement",
+      "D": "Suggested without being directly stated"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 28,
+    "source": "Vocab_Test3",
+    "word": "ECLECTIC",
+    "prompt": "Choose the option that best defines the word: ECLECTIC",
+    "options": {
+      "A": "Secret cooperation for a dishonest purpose",
+      "B": "A strong feeling of dislike",
+      "C": "Kind and well-meaning",
+      "D": "Choosing ideas or styles from many different sources"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 29,
+    "source": "Vocab_Test3",
+    "word": "EFFACE",
+    "prompt": "Choose the option that best defines the word: EFFACE",
+    "options": {
+      "A": "Secret cooperation for a dishonest purpose",
+      "B": "Excessive praise or admiration",
+      "C": "To erase or remove completely",
+      "D": "Playfully unusual or unpredictable"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 30,
+    "source": "Vocab_Test3",
+    "word": "EFFICACY",
+    "prompt": "Choose the option that best defines the word: EFFICACY",
+    "options": {
+      "A": "Kept secret, especially for an improper purpose",
+      "B": "The ability to produce the intended result",
+      "C": "To erase or remove completely",
+      "D": "Respectful submission to another's judgement or wishes"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 31,
+    "source": "Vocab_Test3",
+    "word": "ELATED",
+    "prompt": "Choose the option that best defines the word: ELATED",
+    "options": {
+      "A": "Extremely happy and excited",
+      "B": "Changing mood or behaviour quickly and unpredictably",
+      "C": "Having extensive knowledge gained through study",
+      "D": "Common or widespread"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 32,
+    "source": "Vocab_Test3",
+    "word": "ELOQUENT",
+    "prompt": "Choose the option that best defines the word: ELOQUENT",
+    "options": {
+      "A": "Firmly loyal or determined",
+      "B": "Fluent and persuasive in speaking or writing",
+      "C": "Mysterious and difficult to understand",
+      "D": "To unfairly criticise or belittle"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 33,
+    "source": "Vocab_Test3",
+    "word": "EMBEZZLE",
+    "prompt": "Choose the option that best defines the word: EMBEZZLE",
+    "options": {
+      "A": "Capable of working successfully",
+      "B": "Firmly loyal or determined",
+      "C": "Lack of interest, enthusiasm, or concern",
+      "D": "To steal money entrusted to one's care"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 34,
+    "source": "Vocab_Test3",
+    "word": "EMPATHY",
+    "prompt": "Choose the option that best defines the word: EMPATHY",
+    "options": {
+      "A": "The ability to understand another person's feelings",
+      "B": "Fundamentally different in kind or character",
+      "C": "Occurring occasionally and irregularly",
+      "D": "Moderate in eating and drinking"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 35,
+    "source": "Vocab_Test3",
+    "word": "ENERVATE",
+    "prompt": "Choose the option that best defines the word: ENERVATE",
+    "options": {
+      "A": "To steal money entrusted to one's care",
+      "B": "To weaken or drain energy",
+      "C": "Secret cooperation for a dishonest purpose",
+      "D": "An extreme desire for wealth"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 36,
+    "source": "Vocab_Test3",
+    "word": "EQUIVOCAL",
+    "prompt": "Choose the option that best defines the word: EQUIVOCAL",
+    "options": {
+      "A": "Secret cooperation for a dishonest purpose",
+      "B": "Open to more than one interpretation; unclear",
+      "C": "Kind and well-meaning",
+      "D": "To make something less severe"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 37,
+    "source": "Vocab_Test3",
+    "word": "ERUDITE",
+    "prompt": "Choose the option that best defines the word: ERUDITE",
+    "options": {
+      "A": "Serving as an excellent example",
+      "B": "A person who begs for a living",
+      "C": "Existing naturally from birth",
+      "D": "Having extensive knowledge gained through study"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 38,
+    "source": "Vocab_Test3",
+    "word": "EXACERBATE",
+    "prompt": "Choose the option that best defines the word: EXACERBATE",
+    "options": {
+      "A": "Possible and practical to do",
+      "B": "To make a problem or situation worse",
+      "C": "Unintentional; not done on purpose",
+      "D": "Wanting revenge"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 39,
+    "source": "Vocab_Test3",
+    "word": "EXEMPLARY",
+    "prompt": "Choose the option that best defines the word: EXEMPLARY",
+    "options": {
+      "A": "Firmly loyal or determined",
+      "B": "Using grand, exaggerated language",
+      "C": "Extremely happy and excited",
+      "D": "Serving as an excellent example"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 40,
+    "source": "Vocab_Test3",
+    "word": "FASTIDIOUS",
+    "prompt": "Choose the option that best defines the word: FASTIDIOUS",
+    "options": {
+      "A": "Proper and respectful behaviour",
+      "B": "Extremely happy and excited",
+      "C": "A person fanatically devoted to a cause",
+      "D": "Very attentive to detail; hard to please"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 41,
+    "source": "Vocab_Test3",
+    "word": "FEASIBLE",
+    "prompt": "Choose the option that best defines the word: FEASIBLE",
+    "options": {
+      "A": "Possible and practical to do",
+      "B": "Something placed in a period where it does not belong",
+      "C": "Occurring occasionally and irregularly",
+      "D": "Lack of interest, enthusiasm, or concern"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 42,
+    "source": "Vocab_Test3",
+    "word": "FERVENT",
+    "prompt": "Choose the option that best defines the word: FERVENT",
+    "options": {
+      "A": "Showing intense passion or enthusiasm",
+      "B": "Showing careful and persistent effort",
+      "C": "Involving a lot of effort or difficulty",
+      "D": "Clear and easy to understand"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 43,
+    "source": "Vocab_Test3",
+    "word": "FUTILE",
+    "prompt": "Choose the option that best defines the word: FUTILE",
+    "options": {
+      "A": "Involving a lot of effort or difficulty",
+      "B": "Producing no useful result; pointless",
+      "C": "Lasting only for a short time",
+      "D": "Moderate in eating and drinking"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 44,
+    "source": "Vocab_Test3",
+    "word": "IMPARTIAL",
+    "prompt": "Choose the option that best defines the word: IMPARTIAL",
+    "options": {
+      "A": "To accept something reluctantly without protest",
+      "B": "The quality of being honest and having strong moral principles",
+      "C": "Without faults or mistakes",
+      "D": "Fair and not favouring either side"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 45,
+    "source": "Vocab_Test3",
+    "word": "IMPECCABLE",
+    "prompt": "Choose the option that best defines the word: IMPECCABLE",
+    "options": {
+      "A": "To unfairly criticise or belittle",
+      "B": "A departure from what is normal or expected",
+      "C": "Done with little care or interest",
+      "D": "Without faults or mistakes"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 46,
+    "source": "Vocab_Test3",
+    "word": "IMPLICIT",
+    "prompt": "Choose the option that best defines the word: IMPLICIT",
+    "options": {
+      "A": "An extreme desire for wealth",
+      "B": "Choosing ideas or styles from many different sources",
+      "C": "Firmly loyal or determined",
+      "D": "Suggested without being directly stated"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 47,
+    "source": "Vocab_Test3",
+    "word": "INADVERTENT",
+    "prompt": "Choose the option that best defines the word: INADVERTENT",
+    "options": {
+      "A": "Fundamentally different in kind or character",
+      "B": "An extreme desire for wealth",
+      "C": "A person fanatically devoted to a cause",
+      "D": "Unintentional; not done on purpose"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 48,
+    "source": "Vocab_Test3",
+    "word": "INCORRIGIBLE",
+    "prompt": "Choose the option that best defines the word: INCORRIGIBLE",
+    "options": {
+      "A": "Very attentive to detail; hard to please",
+      "B": "Likely to change suddenly or become unstable",
+      "C": "Unlikely to change or improve, often for the worse",
+      "D": "Playfully unusual or unpredictable"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 49,
+    "source": "Vocab_Test3",
+    "word": "INDIGNANT",
+    "prompt": "Choose the option that best defines the word: INDIGNANT",
+    "options": {
+      "A": "Angry because something is unfair or wrong",
+      "B": "Existing naturally from birth",
+      "C": "Unintentional; not done on purpose",
+      "D": "Wanting revenge"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 50,
+    "source": "Vocab_Test3",
+    "word": "INNATE",
+    "prompt": "Choose the option that best defines the word: INNATE",
+    "options": {
+      "A": "Clear and easy to understand",
+      "B": "Wanting revenge",
+      "C": "Existing naturally from birth",
+      "D": "Fluent and persuasive in speaking or writing"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 51,
+    "source": "Vocab_Test3",
+    "word": "INSIDIOUS",
+    "prompt": "Choose the option that best defines the word: INSIDIOUS",
+    "options": {
+      "A": "Plain and without comfort or decoration",
+      "B": "Showing intense passion or enthusiasm",
+      "C": "Lack of interest, enthusiasm, or concern",
+      "D": "Gradually harmful in a way that is not easily noticed"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 52,
+    "source": "Vocab_Test3",
+    "word": "INTEGRITY",
+    "prompt": "Choose the option that best defines the word: INTEGRITY",
+    "options": {
+      "A": "To unfairly criticise or belittle",
+      "B": "Involving a lot of effort or difficulty",
+      "C": "The quality of being honest and having strong moral principles",
+      "D": "Honest and direct"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 53,
+    "source": "Vocab_Test3",
+    "word": "JUDICIOUS",
+    "prompt": "Choose the option that best defines the word: JUDICIOUS",
+    "options": {
+      "A": "Strong and healthy; able to withstand difficulty",
+      "B": "A departure from what is normal or expected",
+      "C": "Showing good judgement",
+      "D": "The ability to produce the intended result"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 54,
+    "source": "Vocab_Test3",
+    "word": "LUCID",
+    "prompt": "Choose the option that best defines the word: LUCID",
+    "options": {
+      "A": "Excessive praise or admiration",
+      "B": "Lack of interest, enthusiasm, or concern",
+      "C": "Clear and easy to understand",
+      "D": "A departure from what is normal or expected"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 55,
+    "source": "Vocab_Test3",
+    "word": "LUGUBRIOUS",
+    "prompt": "Choose the option that best defines the word: LUGUBRIOUS",
+    "options": {
+      "A": "Serving as an excellent example",
+      "B": "Looking or sounding overly sad",
+      "C": "To weaken or drain energy",
+      "D": "Persistent and unwilling to give up"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 56,
+    "source": "Vocab_Test3",
+    "word": "MENDICANT",
+    "prompt": "Choose the option that best defines the word: MENDICANT",
+    "options": {
+      "A": "A person who begs for a living",
+      "B": "To make something less severe",
+      "C": "Choosing ideas or styles from many different sources",
+      "D": "Hostile and eager to fight"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 57,
+    "source": "Vocab_Test3",
+    "word": "MERCURIAL",
+    "prompt": "Choose the option that best defines the word: MERCURIAL",
+    "options": {
+      "A": "Expressing much in few words",
+      "B": "Existing naturally from birth",
+      "C": "To unfairly criticise or belittle",
+      "D": "Changing mood or behaviour quickly and unpredictably"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 58,
+    "source": "Vocab_Test3",
+    "word": "MITIGATE",
+    "prompt": "Choose the option that best defines the word: MITIGATE",
+    "options": {
+      "A": "A departure from what is normal or expected",
+      "B": "Common or widespread",
+      "C": "Gradually harmful in a way that is not easily noticed",
+      "D": "To make something less severe"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 59,
+    "source": "Vocab_Test3",
+    "word": "NOVICE",
+    "prompt": "Choose the option that best defines the word: NOVICE",
+    "options": {
+      "A": "Clear and easy to understand",
+      "B": "Firmly loyal or determined",
+      "C": "Lasting only for a short time",
+      "D": "A person new to an activity or subject"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 60,
+    "source": "Vocab_Test3",
+    "word": "ONEROUS",
+    "prompt": "Choose the option that best defines the word: ONEROUS",
+    "options": {
+      "A": "Done with little care or interest",
+      "B": "Involving a lot of effort or difficulty",
+      "C": "Able to recover quickly from difficulty",
+      "D": "A state of calmness and peace"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 61,
+    "source": "Vocab_Test3",
+    "word": "PARADOX",
+    "prompt": "Choose the option that best defines the word: PARADOX",
+    "options": {
+      "A": "Very attentive to detail; hard to please",
+      "B": "Using grand, exaggerated language",
+      "C": "Something placed in a period where it does not belong",
+      "D": "A statement that seems contradictory but may be true"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 62,
+    "source": "Vocab_Test3",
+    "word": "PERFUNCTORY",
+    "prompt": "Choose the option that best defines the word: PERFUNCTORY",
+    "options": {
+      "A": "Expressing much in few words",
+      "B": "Done with little care or interest",
+      "C": "The ability to produce the intended result",
+      "D": "Honest and direct"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 63,
+    "source": "Vocab_Test3",
+    "word": "PRECARIOUS",
+    "prompt": "Choose the option that best defines the word: PRECARIOUS",
+    "options": {
+      "A": "A lack of harmony or agreement",
+      "B": "Uncertain or likely to become dangerous",
+      "C": "Clear and easy to understand",
+      "D": "Wanting revenge"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 64,
+    "source": "Vocab_Test3",
+    "word": "PREVALENT",
+    "prompt": "Choose the option that best defines the word: PREVALENT",
+    "options": {
+      "A": "Common or widespread",
+      "B": "Respectful submission to another's judgement or wishes",
+      "C": "To erase or remove completely",
+      "D": "Long-lasting bitterness or resentment"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 65,
+    "source": "Vocab_Test3",
+    "word": "PRUDENT",
+    "prompt": "Choose the option that best defines the word: PRUDENT",
+    "options": {
+      "A": "Wise and careful, especially about decisions",
+      "B": "Common or widespread",
+      "C": "Logical and consistent; easy to understand",
+      "D": "Changing mood or behaviour quickly and unpredictably"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 66,
+    "source": "Vocab_Test3",
+    "word": "RANCOR",
+    "prompt": "Choose the option that best defines the word: RANCOR",
+    "options": {
+      "A": "The ability to understand another person's feelings",
+      "B": "Bitterness or ill feeling in speech or behaviour",
+      "C": "Able to recover quickly from difficulty",
+      "D": "Long-lasting bitterness or resentment"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 67,
+    "source": "Vocab_Test3",
+    "word": "RESILIENT",
+    "prompt": "Choose the option that best defines the word: RESILIENT",
+    "options": {
+      "A": "Available in large amounts",
+      "B": "Bitterness or ill feeling in speech or behaviour",
+      "C": "Logical and consistent; easy to understand",
+      "D": "Able to recover quickly from difficulty"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 68,
+    "source": "Vocab_Test3",
+    "word": "RHETORIC",
+    "prompt": "Choose the option that best defines the word: RHETORIC",
+    "options": {
+      "A": "Producing no useful result; pointless",
+      "B": "Language used to persuade or impress",
+      "C": "Changing suddenly and unpredictably",
+      "D": "Done with little care or interest"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 69,
+    "source": "Vocab_Test3",
+    "word": "ROBUST",
+    "prompt": "Choose the option that best defines the word: ROBUST",
+    "options": {
+      "A": "Strong and healthy; able to withstand difficulty",
+      "B": "Kept secret, especially for an improper purpose",
+      "C": "Fluent and persuasive in speaking or writing",
+      "D": "Fair and not favouring either side"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 70,
+    "source": "Vocab_Test3",
+    "word": "SCRUTINIZE",
+    "prompt": "Choose the option that best defines the word: SCRUTINIZE",
+    "options": {
+      "A": "Done with little care or interest",
+      "B": "To examine very carefully",
+      "C": "Using grand, exaggerated language",
+      "D": "A departure from what is normal or expected"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 71,
+    "source": "Vocab_Test3",
+    "word": "SERENITY",
+    "prompt": "Choose the option that best defines the word: SERENITY",
+    "options": {
+      "A": "A state of calmness and peace",
+      "B": "Wanting revenge",
+      "C": "To accept something reluctantly without protest",
+      "D": "Plain and without comfort or decoration"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 72,
+    "source": "Vocab_Test3",
+    "word": "SPORADIC",
+    "prompt": "Choose the option that best defines the word: SPORADIC",
+    "options": {
+      "A": "The ability to understand another person's feelings",
+      "B": "A departure from what is normal or expected",
+      "C": "Occurring occasionally and irregularly",
+      "D": "Serving as an excellent example"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 73,
+    "source": "Vocab_Test3",
+    "word": "STEADFAST",
+    "prompt": "Choose the option that best defines the word: STEADFAST",
+    "options": {
+      "A": "Secret cooperation for a dishonest purpose",
+      "B": "Honest and direct",
+      "C": "Suggested without being directly stated",
+      "D": "Firmly loyal or determined"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 74,
+    "source": "Vocab_Test3",
+    "word": "STRINGENT",
+    "prompt": "Choose the option that best defines the word: STRINGENT",
+    "options": {
+      "A": "Kept secret, especially for an improper purpose",
+      "B": "Strict, precise, and demanding",
+      "C": "A person who begs for a living",
+      "D": "Likely to change suddenly or become unstable"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 75,
+    "source": "Vocab_Test3",
+    "word": "TENACIOUS",
+    "prompt": "Choose the option that best defines the word: TENACIOUS",
+    "options": {
+      "A": "Having extensive knowledge gained through study",
+      "B": "Choosing ideas or styles from many different sources",
+      "C": "Persistent and unwilling to give up",
+      "D": "To weaken or drain energy"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 76,
+    "source": "Vocab_Test3",
+    "word": "TRANSIENT",
+    "prompt": "Choose the option that best defines the word: TRANSIENT",
+    "options": {
+      "A": "Lasting only for a short time",
+      "B": "The quality of being brief",
+      "C": "A departure from what is normal or expected",
+      "D": "Kind and well-meaning"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 77,
+    "source": "Vocab_Test3",
+    "word": "UNWAVERING",
+    "prompt": "Choose the option that best defines the word: UNWAVERING",
+    "options": {
+      "A": "The ability to understand another person's feelings",
+      "B": "Strong and healthy; able to withstand difficulty",
+      "C": "Firm and not changing in purpose or belief",
+      "D": "Hostile and eager to fight"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 78,
+    "source": "Vocab_Test3",
+    "word": "VIABLE",
+    "prompt": "Choose the option that best defines the word: VIABLE",
+    "options": {
+      "A": "Choosing ideas or styles from many different sources",
+      "B": "Capable of working successfully",
+      "C": "Wanting revenge",
+      "D": "To steal money entrusted to one's care"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 79,
+    "source": "Vocab_Test3",
+    "word": "VINDICTIVE",
+    "prompt": "Choose the option that best defines the word: VINDICTIVE",
+    "options": {
+      "A": "Firm and not changing in purpose or belief",
+      "B": "Wanting revenge",
+      "C": "A difficult problem with no easy solution",
+      "D": "Able to recover quickly from difficulty"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 80,
+    "source": "Vocab_Test3",
+    "word": "VOLATILE",
+    "prompt": "Choose the option that best defines the word: VOLATILE",
+    "options": {
+      "A": "To steal money entrusted to one's care",
+      "B": "Serving as an excellent example",
+      "C": "Showing careful and persistent effort",
+      "D": "Likely to change suddenly or become unstable"
+    },
+    "correct": "D",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 81,
+    "source": "Vocab_Test3",
+    "word": "WHIMSICAL",
+    "prompt": "Choose the option that best defines the word: WHIMSICAL",
+    "options": {
+      "A": "Kind and well-meaning",
+      "B": "Playfully unusual or unpredictable",
+      "C": "Respectful submission to another's judgement or wishes",
+      "D": "To make a problem or situation worse"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 82,
+    "source": "Vocab_Test3",
+    "word": "ZEALOT",
+    "prompt": "Choose the option that best defines the word: ZEALOT",
+    "options": {
+      "A": "A person fanatically devoted to a cause",
+      "B": "Occurring occasionally and irregularly",
+      "C": "A state of calmness and peace",
+      "D": "Mysterious and difficult to understand"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 83,
+    "source": "Vocab_Test3",
+    "word": "ABERRATION",
+    "prompt": "Choose the option that best defines the word: ABERRATION",
+    "options": {
+      "A": "A statement that seems contradictory but may be true",
+      "B": "Existing naturally from birth",
+      "C": "A departure from what is normal or expected",
+      "D": "Uncertain or likely to become dangerous"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 84,
+    "source": "Vocab_Test3",
+    "word": "AMENABLE",
+    "prompt": "Choose the option that best defines the word: AMENABLE",
+    "options": {
+      "A": "Done with little care or interest",
+      "B": "Willing to cooperate or be influenced",
+      "C": "Lack of interest, enthusiasm, or concern",
+      "D": "Very attentive to detail; hard to please"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 85,
+    "source": "Vocab_Test3",
+    "word": "AUSTERE",
+    "prompt": "Choose the option that best defines the word: AUSTERE",
+    "options": {
+      "A": "Plain and without comfort or decoration",
+      "B": "Wise and careful, especially about decisions",
+      "C": "The quality of being brief",
+      "D": "Kept secret, especially for an improper purpose"
+    },
+    "correct": "A",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 86,
+    "source": "Vocab_Test3",
+    "word": "BELIE",
+    "prompt": "Choose the option that best defines the word: BELIE",
+    "options": {
+      "A": "Changing mood or behaviour quickly and unpredictably",
+      "B": "To give a false impression of something",
+      "C": "A statement that seems contradictory but may be true",
+      "D": "Having extensive knowledge gained through study"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 87,
+    "source": "Vocab_Test3",
+    "word": "CONCISE",
+    "prompt": "Choose the option that best defines the word: CONCISE",
+    "options": {
+      "A": "Lack of interest, enthusiasm, or concern",
+      "B": "To accept something reluctantly without protest",
+      "C": "Expressing much in few words",
+      "D": "Respectful submission to another's judgement or wishes"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 88,
+    "source": "Vocab_Test3",
+    "word": "DEFERENCE",
+    "prompt": "Choose the option that best defines the word: DEFERENCE",
+    "options": {
+      "A": "Clear and easy to understand",
+      "B": "Respectful submission to another's judgement or wishes",
+      "C": "To weaken or drain energy",
+      "D": "Strong and healthy; able to withstand difficulty"
+    },
+    "correct": "B",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  },
+  {
+    "id": 89,
+    "source": "Vocab_Test3",
+    "word": "DISPARATE",
+    "prompt": "Choose the option that best defines the word: DISPARATE",
+    "options": {
+      "A": "To express strong disapproval",
+      "B": "Clear and easy to understand",
+      "C": "Fundamentally different in kind or character",
+      "D": "Language used to persuade or impress"
+    },
+    "correct": "C",
+    "topic": "CMAT Vocabulary",
+    "difficulty": "CMAT"
+  }
+]
