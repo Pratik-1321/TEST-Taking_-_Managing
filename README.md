@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CMAT Test Admin Portal
 
 Mentor-controlled test generation portal and proctored student exam platform with live Class Result analytics and per-student PDF result export.
@@ -36,3 +37,6 @@ npm run dev
 
 - **Mentor Portal:** `http://localhost:3000/`
 - **Student Test Link:** `http://localhost:3000/test/<TEST-CODE>`
+=======
+# TEST-Taking_-_Managing
+>>>>>>> fcf8974f32f700e880ee44cdcd71142063c926aa
